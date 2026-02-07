@@ -1,0 +1,53 @@
+{
+  "name": "rfd3ass",
+  "version": "1.0.0",
+  "description": "rfd3ass for Trae - A specialized assistant for RFD3 usage",
+  "author": "rfd3ass community",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "genai",
+    "rfd3",
+    "rfdiffusion3",
+    "protein-design",
+    "code-assistance"
+  ],
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  },
+  "config": {
+    "directories": {
+      "scripts": "../../rfd3ass/scripts",
+      "knowledge": "../../rfd3ass/knowledge",
+      "foundry": "C:\\Users\\XXX\\foundry"
+    },
+    "commands": {
+      "run": {
+        "description": "Run a script",
+        "usage": "run <script-name>",
+        "handler": "run_script"
+      },
+      "list": {
+        "description": "List available resources",
+        "usage": "list <resource-type>",
+        "handler": "list_resources"
+      },
+      "search": {
+        "description": "Search knowledge",
+        "usage": "search knowledge <query>",
+        "handler": "search_knowledge"
+      },
+      "rfd3": {
+        "description": "Ask RFD3 usage questions",
+        "usage": "rfd3 <question>",
+        "handler": "handleRfd3Agent"
+      }
+    },
+    "knowledge": {
+      "enabled": true,
+      "auto_reload": true
+    }
+  }
+}

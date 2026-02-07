@@ -1,0 +1,10 @@
+# Python dependencies for txtpower
+
+# Knowledge management dependencies
+PyYAML==6.0.1
+markdown==3.5.2
+
+# Optional dependencies for development
+pytest==7.4.3
+black==23.11.0
+flake8==6.1.0

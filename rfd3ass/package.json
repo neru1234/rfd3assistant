@@ -1,0 +1,26 @@
+{
+  "name": "rfd3ass",
+  "version": "1.0.0",
+  "description": "rfd3ass for Trae - A specialized assistant for RFD3 usage",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "eslint ."
+  },
+  "keywords": [
+    "genai",
+    "trae",
+    "prompt-driven-development",
+    "code-assistance",
+    "technical-design",
+    "debugging"
+  ],
+  "author": "txtpower community",
+  "license": "MIT",
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.56.0"
+  }
+}
